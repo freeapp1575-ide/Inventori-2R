@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "INVENTORY SPAREPART V1",
+  title: "INVENTORY SPAREPART 2R",
   description: "Database Master Part (245 Item) — Google Sheets + Vercel"
 };
 
