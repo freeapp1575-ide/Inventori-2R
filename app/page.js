@@ -451,7 +451,7 @@ export default function InventoryApp() {
   // BACKUP & RESTORE + BULK CSV IMPORT
   function handleDownloadBackupJson() {
     const snapshot = {
-      app: "INVENTORY SPAREPART V1",
+      app: "INVENTORY SPAREPART 2R",
       exportedAt: new Date().toISOString(),
       items,
       trxIn,
@@ -621,7 +621,7 @@ export default function InventoryApp() {
         .map((v) => `"${String(v ?? "").replace(/"/g, '""')}"`).join(","));
     });
     const blob = new Blob(["\uFEFF" + rows.join("\r\n")], { type: "text/csv;charset=utf-8;" });
-    triggerDownload(blob, `master_sparepart_v1_${todayISO()}.csv`);
+    triggerDownload(blob, `master_sparepart_V1_${todayISO()}.csv`);
     notify("File CSV berhasil diunduh.");
   }
 
@@ -635,7 +635,7 @@ export default function InventoryApp() {
     });
     html += `</table></body></html>`;
     const blob = new Blob(["\uFEFF" + html], { type: "application/vnd.ms-excel;charset=utf-8;" });
-    triggerDownload(blob, `Laporan_Stok_Sparepart_v1_${todayISO()}.xls`);
+    triggerDownload(blob, `Laporan_Stok_Sparepart_V1_${todayISO()}.xls`);
     notify("File Excel (.xls) berhasil diunduh.");
   }
 
@@ -651,7 +651,7 @@ export default function InventoryApp() {
       <div className="min-h-screen bg-[#f4f6f9] flex items-center justify-center p-4">
         <div className="bg-white rounded-xl shadow-lg w-full max-w-md overflow-hidden border border-slate-100">
           <div className="bg-[#6777ef] text-white p-6 text-center">
-            <h1 className="text-xl font-extrabold tracking-wider">INVENTORY SPAREPART V1</h1>
+            <h1 className="text-xl font-extrabold tracking-wider">INVENTORY SPAREPART 2R</h1>
             <p className="text-xs text-indigo-100 mt-1">Database Master Part (245 Item) — Google Sheets + Vercel</p>
           </div>
           <form onSubmit={handleLogin} className="p-6 space-y-4">
@@ -710,7 +710,7 @@ export default function InventoryApp() {
       {/* SIDEBAR — SAMA PERSIS DENGAN VERSI OFFLINE */}
       <aside className={`w-60 bg-white shadow-sm border-r border-slate-100 fixed inset-y-0 left-0 z-40 no-print flex flex-col transition-transform duration-200 ${mobileMenuOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0"}`}>
         <div className="h-16 flex items-center justify-center font-extrabold tracking-widest text-sm text-[#191d21] border-b border-slate-100 px-3 text-center">
-          INVENTORY SPAREPART V1
+          INVENTORY SPAREPART 2R
         </div>
         <nav className="py-3 space-y-0.5 flex-1 overflow-y-auto text-[13.5px]">
           <button
@@ -860,7 +860,7 @@ export default function InventoryApp() {
             <>
               <div className="bg-white rounded-md p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <h1 className="text-xl font-bold">INVENTORY SPAREPART V1</h1>
+                  <h1 className="text-xl font-bold">INVENTORY SPAREPART 2R</h1>
                   <p className="text-xs text-slate-500">Login sebagai <strong>{authUser.name}</strong> ({authUser.role})</p>
                 </div>
                 {canManageWarehouse && (
