@@ -4,7 +4,7 @@ import { useState, useEffect, useMemo, useRef } from "react";
 import fallbackItems from "../data/fallback_data.json";
 
 const DEFAULT_LINES = ["PUA LINE", "MOTOR LINE", "PP LINE", "MCVT LINE", "FLEXY LINE", "DPS LINE", "TRF LINE"];
-const DEFAULT_SIMPAN = ["WAREHOUSE", "RAK 4R", "Lemari Sliding Office"];
+const DEFAULT_SIMPAN = ["WAREHOUSE", "RAK 2R", "Lemari Sliding Office"];
 const DEFAULT_SUPPLIERS = ["PT Misumi Indonesia", "PT SMC Automation Indonesia", "PT Keyence Indonesia", "PT Mitsubishi Electric", "PT Fuji Electric Indonesia"];
 
 const ROLE_DEFINITIONS = [
@@ -698,7 +698,7 @@ export default function InventoryApp() {
 
   const simpleMasterConfig = {
     "master-mfg": { title: "Master MFG / Maker", category: "mfg", placeholder: "Nama Maker / Merk (contoh: Keyence, SMC, Misumi)", rows: masterLists.mfg },
-    "master-simpan": { title: "Master Lokasi Simpan", category: "simpan", placeholder: "Nama Lokasi (contoh: WAREHOUSE, RAK 4R, Lemari Sliding Office)", rows: masterLists.simpan },
+    "master-simpan": { title: "Master Lokasi Simpan", category: "simpan", placeholder: "Nama Lokasi (contoh: WAREHOUSE, RAK 2R, Lemari Sliding Office)", rows: masterLists.simpan },
     "master-supplier": { title: "Master Supplier", category: "supplier", placeholder: "Nama Perusahaan Supplier", rows: masterLists.supplier },
     "master-mesin": { title: "Master Mesin / Line Tujuan", category: "mesin", placeholder: "Nama Mesin / Production Line (contoh: MCVT LINE, PUA LINE)", rows: masterLists.mesin }
   }[page];
